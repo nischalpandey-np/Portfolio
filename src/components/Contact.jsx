@@ -54,6 +54,9 @@ const Contact = () => {
             <Roll>{profile.email}</Roll>
           </a>
           <CopyButton text={profile.email} />
+          <a className="pill" href={`tel:${profile.phone.replace(/\s+/g, "")}`}>
+            <Roll>{profile.phone}</Roll>
+          </a>
         </div>
         <p className="contact__intro" data-reveal>
           Open to new projects, collaborations, or just a good conversation.

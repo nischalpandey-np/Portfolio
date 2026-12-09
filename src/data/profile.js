@@ -3,9 +3,10 @@
 
 export const profile = {
   name: "Nischal Pandey",
-  role: "Frontend & full-stack developer",
+  role: "Junior Full-Stack Developer",
   location: "Kathmandu, Nepal",
   timeZone: "Asia/Kathmandu",
+  phone: "+977 9766305007",
   email: "fsd.nischal@gmail.com",
   portrait: "/nischal-portrait.webp",
   links: [
@@ -18,25 +19,50 @@ export const profile = {
 export const timeline = [
   {
     kind: "Work",
-    title: "Frontend Developer",
-    org: "Rahu Doom Pvt Ltd",
-    start: "May 2026",
-    end: null,
+    title: "Junior Full-Stack Developer",
+    org: "Zilfox Technologies",
+    start: "Aug 10, 2026",
+    end: "Nov 10, 2026",
     summary:
-      "Building production web applications and platforms: scalable React front ends, performance work, and close collaboration with cross-functional teams.",
+      "Worked on Zilfox's SaaS products, Hostro and Servora, supporting full-stack product workflows. Managed Zilfox's official social media channels, supported digital marketing, and created promotional posters and AI-generated videos.",
+  },
+  {
+    kind: "Work",
+    title: "Frontend Developer Intern (React)",
+    org: "Rahudoom",
+    start: "Jul 1, 2026",
+    end: "Aug 1, 2026",
+    summary:
+      "Built static websites with integrated admin panels using React. Used React libraries, including routing and animation tools, to implement navigation and interactive user experiences.",
   },
   {
     kind: "Study",
-    title: "B.Sc. CSIT",
+    title: "BSc CSIT",
     org: "Metropolitan College, Kathmandu",
     start: "2025",
     end: null,
     summary:
-      "Computer Science & Information Technology. Coursework in data structures, database systems, operating systems, web technologies and OOP.",
+      "BSc in Computer Science and Information Technology. Certifications: System Design Fundamentals (freeCodeCamp), Developing AI Applications with Flask (IBM/Coursera), Prompt Engineering for LLMs (freeCodeCamp), and Fundamentals of Cloud Computing (5Minutes Engineering).",
   },
 ];
 
 // Tools used day to day that aren't tied to a specific listed project.
-export const alsoUsing = ["JavaScript", "TypeScript", "Next.js", "REST APIs", "Git", "Figma"];
+export const alsoUsing = [
+  "JavaScript",
+  "Python",
+  "C/C++",
+  "HTML5",
+  "CSS3",
+  "REST APIs",
+  "MySQL",
+  "PostgreSQL",
+  "Git",
+  "GitHub",
+  "VS Code",
+  "Vercel",
+  "Netlify",
+  "Railway",
+  "Render",
+];
 
 export const learning = ["Docker", "AWS", "Redis", "GraphQL", "tRPC"];

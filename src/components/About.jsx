@@ -10,17 +10,17 @@ const About = ({ onOpenWindow }) => (
       <div className="about">
         <ScrollWords
           className="about__lead"
-          text="Frontend developer in Kathmandu — working at Rahu Doom Pvt Ltd and studying Computer Science & IT at Metropolitan College."
+          text="Junior Full-Stack Developer and BSc CSIT student in Kathmandu — building React websites, REST APIs, and SaaS product workflows."
         />
 
         <div className="about__body" data-reveal>
           <p>
-            Most of what I build is React: booking flows, appointment pages, maps, carousels — the parts of a site
-            people actually touch.
+            Most of what I build is React: websites, booking flows, integrated admin panels, interactive maps, and
+            animated interfaces — paired with Node.js, Express, and databases when a project needs a full-stack backend.
           </p>
           <p>
-            When a project calls for it I take on the backend too. On Himalayan Bellevue Resort I was the full-stack
-            developer, from the React front end to the Express API and MongoDB data behind it.
+            I’ve contributed to SaaS products like Hostro and Servora at Zilfox Technologies, interned as a React
+            developer at Rahudoom, and supported digital marketing with promotional posters and AI-generated videos.
           </p>
           <p>
             And yes, this site has a television in it. Change the channel to play Snake or Minesweeper, or open{" "}

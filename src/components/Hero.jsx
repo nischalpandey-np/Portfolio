@@ -37,9 +37,9 @@ const Hero = () => {
           <Arrow />
           <h1 id="hero-title">
             <span className="sr-only">Nischal Pandey, </span>
-            Frontend <span className="serif">&amp;</span> full‑stack developer
+            Junior <span className="serif">full‑stack</span> developer
           </h1>
-          <p>React front ends — and, when a project needs it, the Node.js API and database behind them.</p>
+          <p>Building React websites, Node.js REST APIs, and SaaS product workflows — plus digital content and AI-assisted video.</p>
         </div>
 
         <div className="hero__location enter" style={{ "--delay": "500ms" }}>
